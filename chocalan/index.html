@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Chocalán · Inventario y ventas</title>
+<style>html,body{margin:0;height:100%;background:#f6f4f1}iframe{border:0;width:100%;height:100%;display:block}</style>
+</head>
+<body>
+<iframe id="app" title="Chocalán · Inventario y ventas"></iframe>
+<script>
+  // Muestra la web app de Apps Script sin su aviso. Microsoft vuelve aquí con ?code&state: se pasan al iframe y se limpian de la barra.
+  var EXEC = 'https://script.google.com/macros/s/AKfycbyLSQc9Ey0rj0DX1XPQIro9XsuSNQpSrFlPeok1076LYVljwB-g-FgJpLeNz1665kDTbQ/exec';
+  var q = new URLSearchParams(location.search), src = EXEC + '?portal=1';
+  ['code', 'state', 'error', 'error_description'].forEach(function (k) { if (q.get(k)) src += '&' + k + '=' + encodeURIComponent(q.get(k)); });
+  if (location.search) history.replaceState(null, '', location.pathname);
+  document.getElementById('app').src = src;
+</script>
+</body>
+</html>
