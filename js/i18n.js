@@ -51,7 +51,7 @@ window.translations = {
     "quote_author": "— Confucio",
     "contact_label": "Hablemos",
     "contact_title": "Contáctenos",
-    "contact_body": "Cuéntenos su situación por escrito: tamaño de la empresa o del patrimonio, número de sociedades, países e instituciones financieras con que opera. Con esa información le respondemos con una propuesta concreta.",
+    "contact_body": "Cuéntenos qué necesita y le responderemos a la brevedad.",
     "contact_form_text": "Complete nuestro formulario de contacto. El proceso toma menos de dos minutos.",
     "contact_form_btn": "Ir al formulario de contacto",
     "footer_copy": "© Fractal Finance · Santiago de Chile · contacto@fractalfinance.io",
@@ -72,7 +72,15 @@ window.translations = {
     "c4_body": "Estudio de precios de transferencia para los servicios entre una empresa chilena y su filial en el extranjero: análisis funcional, búsqueda de comparables sobre 108 sociedades con fuentes públicas latinoamericanas, sin bases de datos licenciadas, y cálculo del ajuste a la mediana. Criterio validado por el asesor fiscal local.",
     "c5_tag": "Grupo empresarial · Procesos de venta",
     "c5_title": "Tres procesos de venta simultáneos",
-    "c5_body": "Asesoría en tres procesos de venta en paralelo: empresa de trading internacional, empresa productiva y activo agrícola. Modelamiento, valorización y acompañamiento en la negociación de cada operación."
+    "c5_body": "Asesoría en tres procesos de venta en paralelo: empresa de trading internacional, empresa productiva y activo agrícola. Modelamiento, valorización y acompañamiento en la negociación de cada operación.",
+    "sectors_label": "Experiencia sectorial",
+    "sectors_title": "Sectores que <em>conocemos</em>",
+    "sec1": "Fintech y servicios financieros",
+    "sec2": "Vitivinícola",
+    "sec3": "Producción audiovisual",
+    "sec4": "Tecnología",
+    "sec5": "Energía renovable",
+    "sec6": "Holdings e inversiones familiares"
   },
   "en": {
     "nav_vision": "Vision",
@@ -122,7 +130,7 @@ window.translations = {
     "quote_author": "— Confucius",
     "contact_label": "Get in touch",
     "contact_title": "Contact us",
-    "contact_body": "Tell us about your situation in writing: size of the company or estate, number of entities, countries and financial institutions involved. With that information we will reply with a concrete proposal.",
+    "contact_body": "Tell us what you need and we will get back to you shortly.",
     "contact_form_text": "Fill out our contact form. It takes less than two minutes.",
     "contact_form_btn": "Go to the contact form",
     "footer_copy": "© Fractal Finance · Santiago, Chile · contacto@fractalfinance.io",
@@ -143,7 +151,15 @@ window.translations = {
     "c4_body": "Transfer pricing study for services between a Chilean company and its foreign subsidiary: functional analysis, comparables search across 108 companies using public Latin American sources, without licensed databases, and calculation of the adjustment to the median. Approach validated by the local tax advisor.",
     "c5_tag": "Business group · Sale processes",
     "c5_title": "Three simultaneous sale processes",
-    "c5_body": "Advisory on three parallel sale processes: an international trading company, a manufacturing company, and an agricultural asset. Modeling, valuation, and negotiation support for each transaction."
+    "c5_body": "Advisory on three parallel sale processes: an international trading company, a manufacturing company, and an agricultural asset. Modeling, valuation, and negotiation support for each transaction.",
+    "sectors_label": "Sector experience",
+    "sectors_title": "Sectors we <em>know</em>",
+    "sec1": "Fintech and financial services",
+    "sec2": "Wine",
+    "sec3": "Audiovisual production",
+    "sec4": "Technology",
+    "sec5": "Renewable energy",
+    "sec6": "Family holdings and investments"
   }
 };
 
